@@ -1,13 +1,7 @@
 <?php
 session_start();
-
-if (isset($_SESSION['rol']) && $_SESSION['rol'] === 'audit_user') {
-    $dbuser = 'audit_user';
-    $dbpass = 'Audit*2026';
-} else {
     $dbuser = 'dev_user';
-    $dbpass = 'User*2026';
-}
+    $dbpass = 'Dev*2026';
 
 $host   = 'localhost';
 $dbname = 'truperDoce';
