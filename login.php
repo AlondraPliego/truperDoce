@@ -66,7 +66,7 @@ else {
 <div class="wrapper">
     <div class="izq">
         <div class="ic">🔐</div>
-        <div class="logo">Tru<span>per</span></div>
+        <div class="logo">Admin<span>Alondra</span></div>
         <p>Portal de administración interna.<br>Acceso restringido al personal autorizado.</p>
     </div>
     <div class="der">
