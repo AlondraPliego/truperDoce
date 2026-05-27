@@ -103,7 +103,7 @@
 </nav>
 
 <section id="inicio">
-    <h1>Herramientas de <em>calidad</em><br>para profesionales</h1>
+    <h1>TRUPER Herramientas de <em>calidad</em><br>para profesionales</h1>
     <p class="sub">Más de 5,000 productos para construcción, plomería, electricidad y acabados.</p>
     <a href="#productos" class="btn-hero">Ver catálogo</a>
     <div class="hero-tags">
